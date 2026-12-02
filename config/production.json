@@ -41,5 +41,19 @@
         "username": "admin@opentermsarchive.org"
       }
     }
+  },
+  "@opentermsarchive/issue-reporter": {
+    "type": "github",
+    "repositories": {
+      "declarations": "OpenTermsArchive/kenya-declarations",
+      "versions": "OpenTermsArchive/kenya-versions",
+      "snapshots": "OpenTermsArchive/kenya-snapshots"
+    },
+    "collectionApi": {
+      "url": "http://127.0.0.1:3000/collection-api/v1"
+    },
+    "logger": {
+      "timestampPrefix": false
+    }
   }
 }
