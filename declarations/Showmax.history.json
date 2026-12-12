@@ -1,0 +1,12 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://stories.showmax.com/ke/terms-of-use",
+      "select": [
+        ".py-12"
+      ],
+      "executeClientScripts": true,
+      "validUntil": "2026-10-22T16:31:48Z"
+    }
+  ]
+}
