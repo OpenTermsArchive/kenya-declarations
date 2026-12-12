@@ -1,0 +1,11 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://sling.money/legal/terms-of-service",
+      "select": [
+        ".framer-1s6u3nd"
+      ],
+      "validUntil": "2026-10-22T16:31:17Z"
+    }
+  ]
+}
