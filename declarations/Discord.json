@@ -1,0 +1,480 @@
+{
+  "name": "Discord",
+  "terms": {
+    "Terms of Service": {
+      "combine": [
+        {
+          "fetch": "https://discord.com/terms"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/360040724612-Why-is-Discord-asking-for-my-birthday",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/30326565624343-How-to-Confirm-Your-Age-Group-on-Discord",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/212500837-How-to-Delete-your-Discord-Account",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/360004066391-How-Do-I-Disable-My-Account",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        }
+      ],
+      "select": [
+        ".section-rich"
+      ],
+      "remove": [
+        ".archived-link",
+        ".link-terms"
+      ]
+    },
+    "Privacy Policy": {
+      "select": [
+        ".section-rich"
+      ],
+      "remove": [
+        ".archived-link",
+        ".link-terms"
+      ],
+      "combine": [
+        {
+          "fetch": "https://discord.com/privacy"
+        },
+        {
+          "fetch": "https://discord.com/terms/local-laws"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/5431812448791-How-long-Discord-keeps-your-information",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/21864805694999-Data-Used-to-Improve-Discord",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/21865322754327-Data-Used-to-Personalize-Discord",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/22225542459415-Data-Used-for-Sponsored-Content-on-Discord",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/7933951485975-Visibility-of-Bot-Data-Access",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/360004027692-Requesting-a-Copy-of-your-Data",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/25968222946071-End-to-End-Encryption-for-Audio-and-Video",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/4410339409047-Related-Companies",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        }
+      ]
+    },
+    "Imprint": {
+      "fetch": "https://discord.com/company-information",
+      "select": [
+        ".rich-text-block"
+      ],
+      "filter": [
+        "removeBlankParagraphs"
+      ]
+    },
+    "Community Guidelines": {
+      "combine": [
+        {
+          "fetch": "https://discord.com/guidelines",
+          "select": [
+            ".section-rich"
+          ],
+          "remove": [
+            ".archived-link",
+            ".link-terms"
+          ]
+        },
+        {
+          "fetch": "https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord"
+        },
+        {
+          "fetch": "https://discord.com/safety/our-approach-to-content-moderation"
+        },
+        {
+          "fetch": "https://discord.com/safety/360044159011-what-actions-we-take"
+        },
+        {
+          "fetch": "https://discord.com/safety/360043712172-how-you-can-appeal-our-actions"
+        },
+        {
+          "fetch": "https://discord.com/safety/teen-rights-in-discord-enforcement-policies"
+        },
+        {
+          "fetch": "https://discord.com/safety/remediation-safe-platform"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/18210965981847-Discord-Warning-System",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/6461420677527-Limited-Access-FAQ",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://discord.com/safety/off-platform-behaviors-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/bullying-harassment-threats-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/doxxing-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/hateful-conduct-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/violent-extremism-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/violence-graphic-content-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/child-safety-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/sexual-content-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/non-consensual-intimate-media-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/suicide-self-harm-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/platform-manipulation-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/misinformation-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/identity-authenticity-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/deceptive-practices-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/discord-support-abuse-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/copyright-trademark-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/dangerous-regulated-goods-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/gambling-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/human-trafficking-policy-explainer"
+        },
+        {
+          "fetch": "https://discord.com/safety/sexual-solicitation-policy-explainer"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/360024871991-Discord-Partnership-Code-of-Conduct",
+          "select": [
+            ".article-body"
+          ],
+          "remove": [],
+          "executeClientScripts": true
+        }
+      ],
+      "select": [
+        ".ar-h1-wr",
+        ".article_author-wr",
+        ".article_content-wr"
+      ],
+      "remove": [
+        ".w-condition-invisible",
+        ".tags-black",
+        "img"
+      ]
+    },
+    "Developer Terms": {
+      "combine": [
+        {
+          "fetch": "https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service"
+        },
+        {
+          "fetch": "https://support-dev.discord.com/hc/en-us/articles/8563934450327-Discord-Developer-Policy"
+        },
+        {
+          "fetch": "https://support-dev.discord.com/hc/en-us/articles/30225844245271-Discord-Social-SDK-Terms"
+        },
+        {
+          "fetch": "https://support-dev.discord.com/hc/en-us/articles/8852009977879-App-Directory-Inclusion-Guidelines"
+        }
+      ],
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    },
+    "In-App Purchases Policy": {
+      "combine": [
+        {
+          "fetch": "https://discord.com/terms/paid-services-terms",
+          "select": [
+            ".section-rich"
+          ],
+          "remove": [
+            ".archived-link",
+            ".link-terms"
+          ]
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/360012668071-Refund-Policy",
+          "select": [
+            ".article-body"
+          ],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/26600878251159-Chargebacks-FAQ",
+          "select": [
+            ".article-body"
+          ],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/34215382204567-Early-Fraud-Warning-EFW-Suspensions-FAQ",
+          "select": [
+            ".article-body"
+          ],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/34379888490135-Fraudulent-Charge-Suspension-FAQ",
+          "select": [
+            ".article-body"
+          ],
+          "executeClientScripts": true
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/34380260108951-Unauthorized-Transactions-Suspension-FAQ",
+          "select": [
+            ".article-body"
+          ],
+          "executeClientScripts": true
+        }
+      ]
+    },
+    "Content Monetisation Policy": {
+      "combine": [
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/10575066024983-Monetization-Policy"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms"
+        }
+      ],
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    },
+    "Trackers Policy": {
+      "combine": [
+        {
+          "fetch": "https://discord.com/terms/cookie-policy",
+          "select": [
+            ".section-rich"
+          ],
+          "remove": [
+            ".archived-link",
+            ".link-terms"
+          ]
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/32692261672471-App-Tracking-Transparency-for-iOS",
+          "select": [
+            ".article-body"
+          ],
+          "executeClientScripts": true
+        }
+      ]
+    },
+    "Law Enforcement Guidelines": {
+      "fetch": "https://discord.com/safety/360044157931-working-with-law-enforcement",
+      "select": [
+        ".ar-h1-wr",
+        ".article_author-wr",
+        ".article_content-wr"
+      ],
+      "remove": [
+        ".w-condition-invisible",
+        ".tags-black",
+        "img"
+      ]
+    },
+    "Copyright Claims Policy": {
+      "fetch": "https://support.discord.com/hc/en-us/articles/4410339349655-Discord-s-Copyright-IP-Policy",
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    },
+    "Brand Guidelines": {
+      "fetch": "https://discord.com/branding",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".footer_new",
+        "img"
+      ]
+    },
+    "Advertising Content Policy": {
+      "fetch": "https://support.discord.com/hc/en-us/articles/25516720403223-Ads-Policy",
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    },
+    "Commercial Terms": {
+      "combine": [
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/41619407434391-Discord-Self-Service-Advertising-Terms"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/37892277653399-Discord-Advertising-Terms"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/37892083330583-Custom-Audience-Terms"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/37892056948759-Attribution-Measurement-Terms"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/37866689137431-Advertising-Business-Service-Terms"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/28455100031511-Discord-Advertising-IAB-Addendum"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/41618861207959-Events-API-Terms"
+        }
+      ],
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    },
+    "Data Processor Agreement": {
+      "combine": [
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/37891902561687-Data-Processing-Agreement-Discord-as-a-Processor"
+        },
+        {
+          "fetch": "https://support.discord.com/hc/en-us/articles/37894290456087-Data-Security-Terms"
+        }
+      ],
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    },
+    "Accessibility Statement": {
+      "fetch": "https://discord.com/accessibility-statement",
+      "select": [
+        ".section.offwhite"
+      ],
+      "remove": [
+        ".stage-gallery"
+      ]
+    },
+    "Vulnerability Disclosure Policy": {
+      "fetch": "https://discord.com/security",
+      "select": [
+        "#app-mount"
+      ],
+      "remove": [
+        "header",
+        "[role=\"navigation\"]",
+        "footer",
+        "button",
+        "img"
+      ]
+    },
+    "Deceased Users": {
+      "fetch": "https://support.discord.com/hc/en-us/articles/19872987802263--Deceased-or-Incapacitated-Users",
+      "select": [
+        ".article-body"
+      ],
+      "executeClientScripts": true
+    }
+  }
+}
