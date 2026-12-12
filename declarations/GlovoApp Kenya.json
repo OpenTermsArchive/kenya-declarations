@@ -2,12 +2,9 @@
   "name": "GlovoApp Kenya",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://glovoapp.com/docs/en/legal/terms/?country=ke",
+      "fetch": "https://docs.glovoapp.com/en/ke/terms/",
       "select": [
-        "#legal_content_1"
-      ],
-      "remove": [
-        "#country-selector"
+        "main"
       ]
     }
   }
