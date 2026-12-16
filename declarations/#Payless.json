@@ -2,9 +2,25 @@
   "name": "#Payless",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://payless.africa/terms-and-conditions",
+      "fetch": "https://payless.africa/terms-of-use/",
       "select": [
-        "#main"
+        ".page-content"
+      ],
+      "remove": [
+        ".hidden",
+        "footer",
+        "img"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://payless.africa/privacy-policy/",
+      "select": [
+        ".page-content"
+      ],
+      "remove": [
+        ".hidden",
+        "footer",
+        "img"
       ]
     }
   }
