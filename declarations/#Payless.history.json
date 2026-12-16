@@ -1,0 +1,14 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://payless.africa/terms-and-conditions",
+      "select": [
+        ".framer-188luzq"
+      ],
+      "remove": [
+        ".framer-styles-preset-ggxnek"
+      ],
+      "validUntil": "2026-10-22T16:30:10Z"
+    }
+  ]
+}
