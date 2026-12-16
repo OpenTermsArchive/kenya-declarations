@@ -2,10 +2,12 @@
   "name": "Kilimall",
   "terms": {
     "Privacy Policy": {
-      "fetch": "https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96",
+      "fetch": "https://www.kilimall.co.ke/help-center/oh_3467?c_id=1083",
       "select": [
-        ".help-detail-page"
-      ]
+        "[class*=\"content_title\"]",
+        "[class*=\"content_html\"]"
+      ],
+      "executeClientScripts": true
     }
   }
 }
