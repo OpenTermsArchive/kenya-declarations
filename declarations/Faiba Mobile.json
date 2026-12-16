@@ -2,7 +2,10 @@
   "name": "Faiba Mobile",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://jtl.co.ke/themes/jtl/assets/docs/mobile-terms.pdf"
+      "fetch": "https://jtl.co.ke/legal/mobile-terms",
+      "select": [
+        "article"
+      ]
     }
   }
 }
