@@ -1,0 +1,351 @@
+{
+  "name": "LinkedIn",
+  "terms": {
+    "Terms of Service": {
+      "select": "main",
+      "remove": [
+        ".banner__image-container",
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/user-agreement-summary"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/user-agreement"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/eula"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1379064/"
+        }
+      ]
+    },
+    "Privacy Policy": {
+      "select": "main",
+      "remove": [
+        ".banner__image-container",
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        {
+          "removeQueryParams": [
+            "e",
+            "t"
+          ]
+        },
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/privacy-policy"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1339364/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1340513/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1337820/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1336543/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a5538339/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a6882244/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1336512/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342692/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a7157083/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a7156194/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342443/"
+        }
+      ]
+    },
+    "Trackers Policy": {
+      "select": "main",
+      "remove": ".banner__image-container",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/cookie-policy"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/l/cookie-table"
+        }
+      ]
+    },
+    "Copyright Claims Policy": {
+      "fetch": "https://www.linkedin.com/legal/copyright-policy",
+      "select": "main",
+      "remove": ".banner__image-container",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ]
+    },
+    "Community Guidelines": {
+      "select": "main",
+      "remove": [
+        ".banner__image-container",
+        ".component-standaloneImage",
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/professional-community-policies"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342754/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342756/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1336770/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1349151/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342780/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1340752/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1338803/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1339812/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1337770/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1338800/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1338787/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1377087/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a519782/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1441504/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1340522/"
+        }
+      ]
+    },
+    "Complaints Policy": {
+      "select": "main",
+      "remove": [
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1441505/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a6875998/"
+        }
+      ]
+    },
+    "Live Policy": {
+      "select": "main",
+      "remove": [
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a554240/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a570528/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a568503/"
+        }
+      ]
+    },
+    "Advertising Content Policy": {
+      "select": "main",
+      "remove": [
+        ".banner__image-container",
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/ads-policy"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a1592695/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a8013156/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a7125167/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a1320991/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a9357023/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a9401025/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/lms/answer/a7171708/"
+        }
+      ]
+    },
+    "Commercial Terms": {
+      "select": "main",
+      "remove": [
+        ".banner__image-container",
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/l/linkedin-pages-terms"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/sas-terms"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/jobs-terms-conditions"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/l/jobs-policies"
+        },
+        {
+          "fetch": "https://www.linkedin.com/help/linkedin/answer/a1358799/"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/contracting-entity-terms"
+        }
+      ]
+    },
+    "Data Controller Agreement": {
+      "select": "main",
+      "remove": ".social-share",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/l/page-joint-controller-addendum"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/l/linkedin-independent-controller-addendum"
+        }
+      ]
+    },
+    "Data Processor Agreement": {
+      "select": "main",
+      "remove": ".banner__image-container",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/l/dpa"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/l/bd-dpa"
+        }
+      ]
+    },
+    "Business Mediation Policy": {
+      "fetch": "https://www.linkedin.com/legal/l/mediation-service-providers",
+      "select": "main",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ]
+    },
+    "Developer Terms": {
+      "select": "main",
+      "remove": ".social-share",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.linkedin.com/legal/l/api-terms-of-use"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/l/marketing-api-terms"
+        },
+        {
+          "fetch": "https://www.linkedin.com/legal/l/live-events-api-terms"
+        }
+      ]
+    },
+    "Law Enforcement Guidelines": {
+      "fetch": "https://www.linkedin.com/help/linkedin/answer/a1340284/",
+      "select": "main",
+      "remove": [
+        ".article-details-content__aside",
+        "[data-test-selector=\"relativeTime-container\"]"
+      ],
+      "filter": [
+        "moveBoldOutsideLinks"
+      ]
+    },
+    "Imprint": {
+      "fetch": "https://www.linkedin.com/legal/impressum",
+      "select": "main",
+      "remove": ".banner__image-container",
+      "filter": [
+        "moveBoldOutsideLinks"
+      ]
+    }
+  }
+}
