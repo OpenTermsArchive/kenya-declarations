@@ -1,0 +1,14 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://glovoapp.com/docs/en/legal/terms/?country=ke",
+      "select": [
+        "#legal_content_1"
+      ],
+      "remove": [
+        "#country-selector"
+      ],
+      "validUntil": "2026-10-22T16:30:38Z"
+    }
+  ]
+}
