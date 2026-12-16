@@ -1,0 +1,124 @@
+{
+  "name": "WhatsApp",
+  "terms": {
+    "Terms of Service": {
+      "select": "#content-wrapper",
+      "remove": "[href='#top-of-page']",
+      "combine": [
+        {
+          "fetch": "https://www.whatsapp.com/legal/terms-of-service?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/channels-terms-of-service?locale=en_GB"
+        }
+      ]
+    },
+    "Privacy Policy": {
+      "select": "#content-wrapper",
+      "remove": [
+        "[href='#top-of-page']",
+        "img"
+      ],
+      "executeClientScripts": true,
+      "combine": [
+        {
+          "fetch": "https://www.whatsapp.com/legal/privacy-policy?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/channels-privacy-policy?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/data-privacy-framework?locale=en_GB"
+        }
+      ]
+    },
+    "Business Privacy Policy": {
+      "fetch": "https://www.whatsapp.com/legal/business-app-privacy-policy?locale=en_GB",
+      "select": "#content-wrapper"
+    },
+    "Acceptable Use Policy": {
+      "fetch": "https://www.whatsapp.com/legal/messaging-guidelines?locale=en_GB",
+      "select": "#content-wrapper"
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.whatsapp.com/legal/cookies?locale=en_GB",
+      "select": "#content-wrapper",
+      "remove": "[href='#top-of-page']"
+    },
+    "Data Processor Agreement": {
+      "select": "#content-wrapper",
+      "combine": [
+        {
+          "fetch": "https://www.whatsapp.com/legal/business-data-processing-terms?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/business-data-security-terms?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/business-data-transfer-addendum?locale=en_GB"
+        }
+      ]
+    },
+    "Copyright Claims Policy": {
+      "fetch": "https://www.whatsapp.com/legal/ip-policy?locale=en_GB",
+      "select": "#content-wrapper",
+      "remove": "[href='#top-of-page']"
+    },
+    "Commercial Terms": {
+      "select": [
+        {
+          "startBefore": "[role=\"main\"]",
+          "endBefore": "[role=\"separator\"]"
+        }
+      ],
+      "filter": [
+        {
+          "removeQueryParams": [
+            "h"
+          ]
+        }
+      ],
+      "combine": [
+        {
+          "fetch": "https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-App?locale=en_GB",
+          "select": "#content-wrapper"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-Platform?locale=en_GB",
+          "select": "#content-wrapper"
+        },
+        {
+          "fetch": "https://whatsappbusiness.com/policy/",
+          "select": "main",
+          "remove": ".wp-block-wab-table-of-contents__toggle"
+        },
+        {
+          "fetch": "https://www.whatsapp.com/legal/channels-business-terms?locale=en_GB",
+          "select": "#content-wrapper"
+        },
+        {
+          "fetch": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.facebook.com/legal/WhatsApp-Business-Platform-Cloud-API?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.facebook.com/legal/marketing-messages-API-for-WhatsApp?locale=en_GB"
+        }
+      ],
+      "executeClientScripts": true
+    },
+    "Community Guidelines": {
+      "fetch": "https://www.whatsapp.com/legal/channels-guidelines?locale=en_GB",
+      "select": "#content-wrapper"
+    },
+    "Marketplace Sellers Conditions": {
+      "fetch": "https://www.whatsapp.com/legal/merchant-terms?locale=en_GB",
+      "select": "#content-wrapper"
+    },
+    "Business Mediation Policy": {
+      "fetch": "https://www.whatsapp.com/legal/business-terms/p2b-mediation?locale=en_GB",
+      "select": "#content-wrapper"
+    }
+  }
+}
