@@ -1,0 +1,610 @@
+{
+  "name": "Instagram",
+  "terms": {
+    "Terms of Service": {
+      "remove": [
+        "[role=\"navigation\"]",
+        "[aria-label=\"Copy link\"]",
+        "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+        "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+        "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+        "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+      ],
+      "executeClientScripts": true,
+      "select": [
+        "#help-center-faq-page-container"
+      ],
+      "filter": [
+        "expandHelpCenterExpandables",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ],
+      "combine": [
+        {
+          "fetch": "https://help.instagram.com/581066165581870?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.facebook.com/legal/ai-terms?locale=en_GB",
+          "select": [
+            {
+              "startBefore": "[role=\"main\"]",
+              "endBefore": "[role=\"separator\"]"
+            }
+          ],
+          "remove": [
+            "[role=\"navigation\"]",
+            "fieldset",
+            "[id=\"Related Articles\" i]",
+            "[aria-label=\"Copy link\"]",
+            "[aria-hidden=\"true\"]",
+            "[data-type=\"hscroll-child\"]",
+            "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
+          ],
+          "filter": [
+            {
+              "removeQueryParams": [
+                "h",
+                "_nc_gid",
+                "oh",
+                "oe"
+              ]
+            }
+          ]
+        },
+        {
+          "fetch": "https://help.instagram.com/294919817276863?locale=en_GB"
+        },
+        {
+          "fetch": "https://help.instagram.com/366075557613433?locale=en_GB"
+        },
+        {
+          "fetch": "https://help.instagram.com/139886812848894?locale=en_GB"
+        }
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://mbasic.facebook.com/privacy/policy/printable/?locale=en_GB",
+      "select": [
+        "#root"
+      ],
+      "remove": [
+        "img",
+        "[href=\"#\"]",
+        "[aria-label=\"Watch video\"]",
+        "[href^=\"#annotation-\"]"
+      ],
+      "filter": [
+        {
+          "removeQueryParams": [
+            "h",
+            "locale2"
+          ]
+        }
+      ],
+      "executeClientScripts": true
+    },
+    "Community Guidelines": {
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "[role=\"navigation\"]",
+        "[href=\"#user-experiences\"]",
+        "[href=\"#data\"]",
+        "[href=\"#policy-details\"]",
+        "[role=\"tablist\"]",
+        "[aria-label=\"Video player\"]",
+        "img[alt=\"\"]",
+        "#user-experiences ~ *"
+      ],
+      "filter": [
+        "removeChangeLogLabel",
+        "addTrailingSlashToInternalLinks",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ],
+      "combine": [
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/violence-incitement/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/dangerous-individuals-organizations/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/coordinating-harm-publicizing-crime/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/regulated-goods/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/suicide-self-injury/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/child-sexual-exploitation-abuse-nudity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/sexual-exploitation-adults/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/bullying-harassment/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/human-exploitation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/privacy-violations-image-privacy-rights/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/hate-speech/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/violent-graphic-content/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/adult-nudity-sexual-activity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/sexual-solicitation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/account-integrity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/authentic-identity-representation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/spam/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/cybersecurity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/inauthentic-behavior/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/misinformation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/memorialization/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/intellectual-property/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/meta-intellectual-property/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/additional-protection-minors/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/locally-illegal-products-services/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/community-standards/user-requests/?locale=en_GB"
+        },
+        {
+          "fetch": "https://help.instagram.com/366993040048856?locale=en_GB",
+          "select": [
+            "#help-center-faq-page-container"
+          ],
+          "remove": [
+            "[role=\"navigation\"]",
+            "[aria-label=\"Copy link\"]",
+            "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+            "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+            "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+            "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+          ],
+          "filter": [
+            "expandHelpCenterExpandables",
+            {
+              "removeQueryParams": [
+                "h",
+                "_nc_gid",
+                "oh",
+                "oe"
+              ]
+            }
+          ]
+        },
+        {
+          "fetch": "https://help.instagram.com/517920941588885?locale=en_GB",
+          "select": [
+            "#help-center-faq-page-container"
+          ],
+          "remove": [
+            "[role=\"navigation\"]",
+            "[aria-label=\"Copy link\"]",
+            "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+            "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+            "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+            "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+          ],
+          "filter": [
+            "expandHelpCenterExpandables",
+            {
+              "removeQueryParams": [
+                "h",
+                "_nc_gid",
+                "oh",
+                "oe"
+              ]
+            }
+          ]
+        }
+      ],
+      "executeClientScripts": true
+    },
+    "Live Policy": {
+      "select": [
+        "#help-center-faq-page-container"
+      ],
+      "remove": [
+        "[role=\"navigation\"]",
+        "[aria-label=\"Copy link\"]",
+        "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+        "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+        "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+        "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+      ],
+      "filter": [
+        "expandHelpCenterExpandables",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ],
+      "executeClientScripts": true,
+      "fetch": "https://www.facebook.com/help/instagram/163366675115842/?locale=en_GB"
+    },
+    "Human Rights Policy": {
+      "fetch": "https://humanrights.fb.com/policy/",
+      "select": "main",
+      "remove": [
+        "[role=\"img\"]"
+      ],
+      "executeClientScripts": true
+    },
+    "Content Monetisation Policy": {
+      "select": [
+        "#help-center-faq-page-container"
+      ],
+      "remove": [
+        "[role=\"navigation\"]",
+        "[aria-label=\"Copy link\"]",
+        "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+        "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+        "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+        "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+      ],
+      "executeClientScripts": true,
+      "combine": [
+        {
+          "fetch": "https://help.instagram.com/2635536099905516?locale=en_GB"
+        },
+        {
+          "fetch": "https://help.instagram.com/512371932629820?locale=en_GB"
+        }
+      ],
+      "filter": [
+        "expandHelpCenterExpandables",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ]
+    },
+    "Advertising Content Policy": {
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "[role=\"navigation\"]",
+        "[href=\"#user-experiences\"]",
+        "[href=\"#data\"]",
+        "[href=\"#policy-details\"]",
+        "[role=\"tablist\"]",
+        "[aria-label=\"Video player\"]",
+        "img[alt=\"\"]",
+        "#user-experiences ~ *"
+      ],
+      "filter": [
+        "removeChangeLogLabel",
+        "addTrailingSlashToInternalLinks",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ],
+      "combine": [
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/?locale=en_GB"
+        },
+        {
+          "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/?locale=en_GB"
+        },
+        {
+          "fetch": "https://www.facebook.com/business/help/975570072950669?id=434838534925385&locale=en_GB",
+          "select": [
+            "#redesign-headers",
+            "#faq-page"
+          ],
+          "remove": [
+            "#GBMRelatedLinksSideRoot",
+            "#left-sidenav",
+            "[href=\"#\"]",
+            ".img",
+            "img"
+          ],
+          "filter": [
+            {
+              "removeQueryParams": [
+                "h",
+                "_nc_gid",
+                "oh",
+                "oe"
+              ]
+            }
+          ]
+        },
+        {
+          "fetch": "https://www.facebook.com/business/help/399587795372584?locale=en_GB",
+          "select": [
+            "#redesign-headers",
+            "#faq-page"
+          ],
+          "remove": [
+            "#GBMRelatedLinksSideRoot",
+            "#left-sidenav",
+            "[href=\"#\"]",
+            ".img",
+            "img"
+          ],
+          "filter": [
+            {
+              "removeQueryParams": [
+                "h",
+                "_nc_gid",
+                "oh",
+                "oe"
+              ]
+            }
+          ]
+        }
+      ],
+      "executeClientScripts": true
+    },
+    "Trackers Policy": {
+      "fetch": "https://mbasic.facebook.com/privacy/policies/cookies/printable/?locale=en_GB",
+      "select": [
+        "#root"
+      ],
+      "remove": [
+        "img"
+      ],
+      "filter": [
+        {
+          "removeQueryParams": [
+            "h",
+            "locale2"
+          ]
+        }
+      ]
+    },
+    "Law Enforcement Guidelines": {
+      "fetch": "https://help.instagram.com/494561080557017?locale=en_GB",
+      "select": [
+        "#help-center-faq-page-container"
+      ],
+      "remove": [
+        "[role=\"navigation\"]",
+        "[aria-label=\"Copy link\"]",
+        "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+        "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+        "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+        "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+      ],
+      "executeClientScripts": true,
+      "filter": [
+        "expandHelpCenterExpandables",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ]
+    },
+    "Deceased Users": {
+      "combine": [
+        {
+          "fetch": "https://help.instagram.com/264154560391256?locale=en_GB"
+        },
+        {
+          "fetch": "https://help.instagram.com/231764660354188?locale=en_GB"
+        }
+      ],
+      "executeClientScripts": true,
+      "filter": [
+        "expandHelpCenterExpandables",
+        {
+          "removeQueryParams": [
+            "h",
+            "_nc_gid",
+            "oh",
+            "oe"
+          ]
+        }
+      ],
+      "select": [
+        "#help-center-faq-page-container"
+      ],
+      "remove": [
+        "[role=\"navigation\"]",
+        "[aria-label=\"Copy link\"]",
+        "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+        "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+        "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+        "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+      ]
+    }
+  }
+}
