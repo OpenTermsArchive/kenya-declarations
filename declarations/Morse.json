@@ -1,0 +1,11 @@
+{
+  "name": "Morse",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://morsemoney.com/legal/terms-of-service",
+      "select": [
+        "main"
+      ]
+    }
+  }
+}
