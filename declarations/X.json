@@ -1,0 +1,324 @@
+{
+  "name": "X",
+  "terms": {
+    "Trackers Policy": {
+      "fetch": "https://help.x.com/en/rules-and-policies/x-cookies",
+      "select": [
+        "article header",
+        ".help-article-flow",
+        "#cookie-table"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]"
+    },
+    "Privacy Policy": {
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]",
+      "executeClientScripts": true,
+      "combine": [
+        {
+          "fetch": "https://x.com/en/privacy",
+          "select": "main",
+          "remove": ".ct17-banner-container",
+          "executeClientScripts": false
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/data-processing-legal-bases"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/information-for-parents-and-minor-users"
+        },
+        {
+          "fetch": "https://help.x.com/en/safety-and-security/data-through-partnerships"
+        }
+      ]
+    },
+    "Terms of Service": {
+      "fetch": "https://x.com/en/tos",
+      "select": "main"
+    },
+    "Developer Terms": {
+      "select": "#content-area",
+      "remove": [
+        "button",
+        "img"
+      ],
+      "combine": [
+        {
+          "fetch": "https://docs.x.com/developer-terms/agreement"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/policy"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/restricted-use-cases"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/geo-guidelines"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/ads-api-agreement"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/display-requirements"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/reply-requirements"
+        },
+        {
+          "fetch": "https://docs.x.com/developer-terms/ppu-agreement"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-api",
+          "select": [
+            "article header",
+            ".help-article-flow"
+          ],
+          "remove": "[aria-label=\"Breadcrumb\"]",
+          "executeClientScripts": true
+        }
+      ]
+    },
+    "Commercial Terms": {
+      "fetch": "https://legal.x.com/ads-terms/international.html",
+      "select": "#main-content"
+    },
+    "Law Enforcement Guidelines": {
+      "fetch": "https://help.x.com/en/rules-and-policies/x-law-enforcement-support",
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]"
+    },
+    "In-App Purchases Policy": {
+      "fetch": "https://legal.x.com/en/purchaser-terms.html",
+      "select": "main",
+      "remove": [
+        ".p01-single-page-site-header",
+        ".p02-statement-masthead",
+        ".p05-chapter-navigation",
+        ".p05__wrapper-mobile"
+      ]
+    },
+    "Copyright Claims Policy": {
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]",
+      "combine": [
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/copyright-policy",
+          "executeClientScripts": true,
+          "filter": [
+            "removeImages"
+          ]
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/automated-claims-policy",
+          "executeClientScripts": true
+        }
+      ]
+    },
+    "Data Processor Agreement": {
+      "select": "main",
+      "combine": [
+        {
+          "fetch": "https://privacy.x.com/en/for-our-partners/global-dpa",
+          "remove": [
+            "footer",
+            "nav[aria-label=\"Breadcrumb\"]",
+            "aside"
+          ]
+        },
+        {
+          "fetch": "https://privacy.x.com/en/subprocessors",
+          "remove": [
+            ".ct02__cell-title",
+            "footer",
+            "nav[aria-label=\"Breadcrumb\"]"
+          ]
+        }
+      ]
+    },
+    "Deceased Users": {
+      "fetch": "https://help.x.com/en/rules-and-policies/contact-x-about-a-deceased-family-members-account",
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]",
+      "executeClientScripts": true
+    },
+    "Ranking Parameters Description": {
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]",
+      "executeClientScripts": true,
+      "combine": [
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/recommendations"
+        },
+        {
+          "fetch": "https://help.x.com/en/resources/recommender-systems",
+          "select": "main",
+          "remove": ".ct02__cell-title"
+        }
+      ]
+    },
+    "Community Guidelines": {
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]",
+      "executeClientScripts": true,
+      "combine": [
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-rules"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/violent-content"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/violent-entities"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/child-safety"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/abusive-behavior"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/perpetrators-of-violent-attacks"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/glorifying-self-harm"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/adult-content"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/shopping-policies"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/personal-information"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/intimate-media"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/authenticity"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/election-integrity-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-trademark-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-username-squatting"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/abusive-profile"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/automated-claims-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/counterfeit-goods-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/public-interest"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-limits"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-reach-limited"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/enforcement-options"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-moments-guidelines-and-principles"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/fair-use-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/enforcement-philosophy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/media-literacy-plan"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/illegal-regulated-behaviors"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-automation"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-contest-rules"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/paid-partnerships-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-search-policies"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-rules-and-best-practices"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/notices-on-x",
+          "filter": [
+            "removeImages"
+          ]
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/inactive-x-accounts"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/profile-labels",
+          "filter": [
+            "removeImages"
+          ]
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/verification-policy"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/x-report-violation"
+        },
+        {
+          "fetch": "https://help.x.com/en/using-x/parental-consent"
+        }
+      ]
+    },
+    "Content Monetisation Policy": {
+      "select": [
+        "article header",
+        ".help-article-flow"
+      ],
+      "remove": "[aria-label=\"Breadcrumb\"]",
+      "executeClientScripts": true,
+      "combine": [
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/content-monetization-standards"
+        },
+        {
+          "fetch": "https://help.x.com/en/rules-and-policies/content-monetization-policy"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "name": "Telegram",
+  "terms": {
+    "Privacy Policy": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "combine": [
+        {
+          "fetch": "https://telegram.org/privacy"
+        },
+        {
+          "fetch": "https://telegram.org/privacy-tpa"
+        },
+        {
+          "fetch": "https://telegram.org/privacy/gmailbot"
+        },
+        {
+          "fetch": "https://telegram.org/privacy/youtubebot"
+        }
+      ]
+    },
+    "Terms of Service": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "combine": [
+        {
+          "fetch": "https://telegram.org/tos"
+        },
+        {
+          "fetch": "https://telegram.org/tos/business"
+        },
+        {
+          "fetch": "https://telegram.org/tos/bots"
+        },
+        {
+          "fetch": "https://telegram.org/tos/mini-apps"
+        },
+        {
+          "fetch": "https://telegram.org/tos/p2pl"
+        },
+        {
+          "fetch": "https://telegram.org/faq"
+        }
+      ]
+    },
+    "In-App Purchases Policy": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "combine": [
+        {
+          "fetch": "https://telegram.org/tos/stars"
+        },
+        {
+          "fetch": "https://telegram.org/tos/third-party-payments"
+        }
+      ]
+    },
+    "Content Monetisation Policy": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "fetch": "https://telegram.org/tos/content-creator-rewards"
+    },
+    "Affiliate Agreement": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "fetch": "https://telegram.org/tos/affiliate-program"
+    },
+    "Developer Terms": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "combine": [
+        {
+          "fetch": "https://core.telegram.org/api/terms"
+        },
+        {
+          "fetch": "https://telegram.org/tos/bot-developers"
+        },
+        {
+          "fetch": "https://telegram.org/tos/gateway"
+        },
+        {
+          "fetch": "https://telegram.org/tos/content-licensing"
+        },
+        {
+          "fetch": "https://core.telegram.org/bots/blockchain-guidelines"
+        },
+        {
+          "fetch": "https://core.telegram.org/mtproto/security_guidelines"
+        }
+      ]
+    },
+    "Advertising Content Policy": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "fetch": "https://ads.telegram.org/guidelines"
+    },
+    "Commercial Terms": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "fetch": "https://ads.telegram.org/tos"
+    },
+    "Vulnerability Disclosure Policy": {
+      "select": "#dev_page_content_wrap",
+      "remove": [
+        ".dev_page_bread_crumbs",
+        ".dev_side_nav_wrap",
+        ".anchor"
+      ],
+      "fetch": "https://core.telegram.org/bug-bounty"
+    }
+  }
+}
