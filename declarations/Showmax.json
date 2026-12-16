@@ -1,12 +1,4 @@
 {
   "name": "Showmax",
-  "terms": {
-    "Terms of Service": {
-      "fetch": "https://stories.showmax.com/ke/terms-of-use",
-      "select": [
-        ".py-12"
-      ],
-      "executeClientScripts": true
-    }
-  }
+  "terms": {}
 }
