@@ -9,6 +9,7 @@ dataset: http://102.68.86.60/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/kenya-declarations
 versions: https://github.com/OpenTermsArchive/kenya-versions
 snapshots: https://github.com/OpenTermsArchive/kenya-snapshots
+trackingResults: https://github.com/OpenTermsArchive/kenya-tracking-results
 donations: https://opencollective.com/opentermsarchive/projects/kenya-collection
 logo: https://opentermsarchive.org/images/collections/kenya.png
 languages: [en]
