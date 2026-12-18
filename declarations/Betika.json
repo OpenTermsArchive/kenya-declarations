@@ -2,10 +2,7 @@
   "name": "Betika",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://www.ke.sportpesa.com/terms_and_conditions",
-      "select": [
-        ".text-content"
-      ]
+      "fetch": "https://cdn.betika.com/int_assets/ke/pages/betika-responsible-gaming-policy-2026.pdf"
     }
   }
 }
