@@ -1,0 +1,20 @@
+{
+  "name": "Tala",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://tala.co.ke/loc-terms-and-conditions/",
+      "select": [
+        "[data-elementor-type=\"wp-page\"]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://tala.co.ke/privacy-policy-ke/",
+      "select": [
+        "[data-elementor-type=\"wp-page\"]"
+      ],
+      "remove": [
+        "img"
+      ]
+    }
+  }
+}
