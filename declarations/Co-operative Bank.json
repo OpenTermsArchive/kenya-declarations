@@ -1,0 +1,17 @@
+{
+  "name": "Co-operative Bank",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.co-opbank.co.ke/all_terms_conditions/online-banking-solution-tc/",
+      "select": [
+        ".prose"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.co-opbank.co.ke/data-privacy/",
+      "select": [
+        ".prose"
+      ]
+    }
+  }
+}
