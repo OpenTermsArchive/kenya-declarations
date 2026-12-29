@@ -1,0 +1,8 @@
+{
+  "name": "Airtel Kenya",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://cdn-webportal.airtelstream.net/website/kenya/assets/pdf/ANKL-Privacy-Notice-Final.2.pdf"
+    }
+  }
+}
