@@ -1,0 +1,19 @@
+{
+  "name": "Nation",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://nation.africa/kenya/terms-and-conditions",
+      "select": [
+        ".article-content"
+      ],
+      "remove": [
+        "#article-feedback-banner",
+        ".disqus-block",
+        "noscript"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://static.nation.co.ke/pdfs/NMG-PrivacyPolicy-2020-v1.1.1.pdf"
+    }
+  }
+}
