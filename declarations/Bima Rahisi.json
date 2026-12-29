@@ -6,6 +6,12 @@
       "select": [
         ".blog-page"
       ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.bimarahisi.com/privacy-policy",
+      "select": [
+        ".blog-page"
+      ]
     }
   }
 }
