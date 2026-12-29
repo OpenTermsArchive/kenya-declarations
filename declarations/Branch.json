@@ -1,0 +1,20 @@
+{
+  "name": "Branch",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.branch.co/tou",
+      "select": [
+        ".row.my-10"
+      ],
+      "remove": [
+        "#nav-primary"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.branch.co/pp",
+      "select": [
+        ".row.my-10"
+      ]
+    }
+  }
+}
