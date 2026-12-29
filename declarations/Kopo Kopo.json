@@ -1,0 +1,23 @@
+{
+  "name": "Kopo Kopo",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://kopokopo.co.ke/terms-conditions/",
+      "select": [
+        ".entry-content"
+      ],
+      "remove": [
+        "img"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://app.kopokopo.com/privacy",
+      "select": [
+        ".container"
+      ],
+      "remove": [
+        "a[href*=\"sign_in\"]"
+      ]
+    }
+  }
+}
