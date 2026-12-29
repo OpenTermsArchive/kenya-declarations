@@ -6,6 +6,15 @@
       "select": [
         "main"
       ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://docs.glovoapp.com/en/ke/privacy/",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "img"
+      ]
     }
   }
 }
