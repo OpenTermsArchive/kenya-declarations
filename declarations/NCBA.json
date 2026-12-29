@@ -1,0 +1,17 @@
+{
+  "name": "NCBA",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://ncbagroup.com/ke/terms-conditions/",
+      "select": [
+        ".e-n-tabs-content"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://ncbagroup.com/ke/privacy-policy/",
+      "select": [
+        ".e-n-tabs-content"
+      ]
+    }
+  }
+}
