@@ -1,0 +1,17 @@
+{
+  "name": "Pesapal",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.pesapal.com/terms-and-conditions",
+      "select": [
+        "main"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.pesapal.com/privacy-policy",
+      "select": [
+        "main"
+      ]
+    }
+  }
+}
