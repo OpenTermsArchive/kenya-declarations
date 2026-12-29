@@ -1,0 +1,17 @@
+{
+  "name": "Kenyans.co.ke",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.kenyans.co.ke/terms",
+      "select": [
+        "article"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.kenyans.co.ke/privacy",
+      "select": [
+        "article"
+      ]
+    }
+  }
+}
