@@ -1,0 +1,17 @@
+{
+  "name": "The Standard",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.standardmedia.co.ke/terms-and-conditions",
+      "select": [
+        ".mterms"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.standardmedia.co.ke/privacy-policy",
+      "select": [
+        ".mterms"
+      ]
+    }
+  }
+}
