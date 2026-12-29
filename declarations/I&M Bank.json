@@ -1,0 +1,14 @@
+{
+  "name": "I&M Bank",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.imbankgroup.com/ke/information-security/privacy-notice/",
+      "select": [
+        "article"
+      ],
+      "remove": [
+        "a[href=\"https://www.imbankgroup.com/ke/information/information-security/\"]"
+      ]
+    }
+  }
+}
