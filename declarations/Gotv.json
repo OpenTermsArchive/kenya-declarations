@@ -3,6 +3,18 @@
   "terms": {
     "Terms of Service": {
       "fetch": "https://www.multichoice.com/media/2140/gotv-subscriber-terms-and-conditions-kenya.pdf"
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.multichoice.com/privacy-cookie-notice-overview.php",
+      "select": [
+        "#tab2"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.multichoice.com/privacy-cookie-notice-overview.php",
+      "select": [
+        "#tab5"
+      ]
     }
   }
 }
