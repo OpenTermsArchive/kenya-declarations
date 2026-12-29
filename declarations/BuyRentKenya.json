@@ -1,0 +1,42 @@
+{
+  "name": "BuyRentKenya",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.buyrentkenya.com/legal",
+      "select": [
+        "#terms-of-use"
+      ],
+      "remove": [
+        "a[href=\"#legal-top\"]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.buyrentkenya.com/privacy-policy",
+      "select": [
+        "article"
+      ],
+      "remove": [
+        "nav",
+        "a[href=\"#privacy-top\"]"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.buyrentkenya.com/legal",
+      "select": [
+        "#cookie-policy"
+      ],
+      "remove": [
+        "a[href=\"#legal-top\"]"
+      ]
+    },
+    "Quality Guidelines": {
+      "fetch": "https://www.buyrentkenya.com/legal",
+      "select": [
+        "#listing-rules"
+      ],
+      "remove": [
+        "a[href=\"#legal-top\"]"
+      ]
+    }
+  }
+}
