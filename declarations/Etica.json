@@ -1,0 +1,17 @@
+{
+  "name": "Etica",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://eticacap.com/terms-of-use/",
+      "select": [
+        "[data-elementor-type=\"wp-page\"]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://eticacap.com/privacy-policy/",
+      "select": [
+        "[data-elementor-type=\"wp-page\"]"
+      ]
+    }
+  }
+}
