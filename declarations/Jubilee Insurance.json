@@ -1,0 +1,17 @@
+{
+  "name": "Jubilee Insurance",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://jubileeinsurance.com/ke/privacy/",
+      "select": [
+        "article"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://jubileeinsurance.com/ke/cookie-policy/",
+      "select": [
+        "article"
+      ]
+    }
+  }
+}
