@@ -1,0 +1,41 @@
+{
+  "name": "Family Bank",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://familybank.co.ke/?page_id=1047",
+      "select": [
+        "section.section-content"
+      ],
+      "remove": [
+        "aside"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://familybank.co.ke/?privacy=privacy-statements",
+      "select": [
+        "section.section-content"
+      ],
+      "remove": [
+        "aside"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://familybank.co.ke/?page_id=9406",
+      "select": [
+        "section.section-content"
+      ],
+      "remove": [
+        "aside"
+      ]
+    },
+    "Complaints Policy": {
+      "fetch": "https://familybank.co.ke/?page_id=2016",
+      "select": [
+        "section.section-content"
+      ],
+      "remove": [
+        "aside"
+      ]
+    }
+  }
+}
