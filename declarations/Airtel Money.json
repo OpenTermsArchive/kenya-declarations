@@ -1,0 +1,8 @@
+{
+  "name": "Airtel Money",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://cdn-webportal.airtelstream.net/website/kenya/assets/pdf/AMKL-Privacy-Notice-Final.2.pdf"
+    }
+  }
+}
