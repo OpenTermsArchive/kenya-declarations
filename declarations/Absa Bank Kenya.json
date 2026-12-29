@@ -1,0 +1,17 @@
+{
+  "name": "Absa Bank Kenya",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.absabank.co.ke/data-privacy-statement/",
+      "select": [
+        "#content"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.absabank.co.ke/cookie-policy/",
+      "select": [
+        "#content"
+      ]
+    }
+  }
+}
