@@ -1,0 +1,23 @@
+{
+  "name": "Britam",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://ke.britam.com/help/other-services/terms-and-conditions",
+      "select": [
+        "article"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://britam.com/legal/privacy-policy",
+      "select": [
+        "article"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://britam.com/legal/cookie-policy",
+      "select": [
+        "article"
+      ]
+    }
+  }
+}
