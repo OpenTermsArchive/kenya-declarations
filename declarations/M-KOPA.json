@@ -1,0 +1,31 @@
+{
+  "name": "M-KOPA",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.m-kopa.com/kenya/terms-of-service",
+      "select": [
+        ".tabs-container"
+      ],
+      "remove": [
+        ".w-tab-menu",
+        ".w-embed",
+        ".w-tab-pane[data-w-tab=\"Tab 3\"]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.m-kopa.com/kenya/privacy-notice",
+      "select": [
+        ".w-tab-pane[data-w-tab=\"Tab 1\"]"
+      ],
+      "remove": [
+        "a[href=\"#main\"]"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.m-kopa.com/kenya/privacy-notice",
+      "select": [
+        ".w-tab-pane[data-w-tab=\"Tab 2\"]"
+      ]
+    }
+  }
+}
