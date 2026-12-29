@@ -6,6 +6,12 @@
       "select": [
         "main"
       ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://morsemoney.com/legal/privacypolicy-cookienotice",
+      "select": [
+        "main"
+      ]
     }
   }
 }
