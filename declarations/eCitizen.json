@@ -1,0 +1,11 @@
+{
+  "name": "eCitizen",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.ecitizen.go.ke/en/privacy-policy",
+      "select": [
+        "article"
+      ]
+    }
+  }
+}
