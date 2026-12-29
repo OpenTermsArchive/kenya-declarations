@@ -1,0 +1,17 @@
+{
+  "name": "Citizen Digital",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://citizen.digital/pages/terms-and-conditions-of-use",
+      "select": [
+        ".page-content"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://citizen.digital/pages/privacy-policy",
+      "select": [
+        ".page-content"
+      ]
+    }
+  }
+}
