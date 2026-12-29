@@ -1,0 +1,17 @@
+{
+  "name": "Faras",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://faras.com/terms/user",
+      "select": [
+        "body"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://faras.com/terms/user_privacy",
+      "select": [
+        "body"
+      ]
+    }
+  }
+}
