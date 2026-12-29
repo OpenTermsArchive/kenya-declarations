@@ -7,6 +7,27 @@
         ".static-page__body"
       ],
       "executeClientScripts": true
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.tuko.co.ke/privacy/",
+      "select": [
+        ".static-page__body"
+      ],
+      "executeClientScripts": true
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.tuko.co.ke/cookie-policy/",
+      "select": [
+        ".static-page__body"
+      ],
+      "executeClientScripts": true
+    },
+    "Editorial Policy": {
+      "fetch": "https://www.tuko.co.ke/policies-and-standards/",
+      "select": [
+        ".static-page__body"
+      ],
+      "executeClientScripts": true
     }
   }
 }
