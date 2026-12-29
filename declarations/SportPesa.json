@@ -6,6 +6,12 @@
       "select": [
         ".text-content"
       ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.ke.sportpesa.com/privacy_policy",
+      "select": [
+        ".text-content"
+      ]
     }
   }
 }
