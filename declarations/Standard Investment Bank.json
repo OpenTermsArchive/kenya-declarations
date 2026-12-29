@@ -1,0 +1,17 @@
+{
+  "name": "Standard Investment Bank",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://sib.co.ke/terms-and-conditions/",
+      "select": [
+        ".entry-content"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://sib.co.ke/privacy-policy/",
+      "select": [
+        ".entry-content"
+      ]
+    }
+  }
+}
