@@ -1,0 +1,25 @@
+{
+  "name": "M-Shwari",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-shwari-terms-conditions",
+      "select": [
+        ".mid-section"
+      ],
+      "remove": [
+        ".border-faq"
+      ],
+      "executeClientScripts": true
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.safaricom.co.ke/data-privacy-statements",
+      "select": [
+        ".mid-section"
+      ],
+      "remove": [
+        ".border-faq"
+      ],
+      "executeClientScripts": true
+    }
+  }
+}
