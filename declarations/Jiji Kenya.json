@@ -1,0 +1,29 @@
+{
+  "name": "Jiji Kenya",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://jiji.co.ke/rules.html",
+      "select": [
+        ".b-static-page__wrapper"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://jiji.co.ke/privacy.html",
+      "select": [
+        ".b-static-page__wrapper"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://jiji.co.ke/jiji-pages/cookie-policy",
+      "select": [
+        ".b-static-page__wrapper"
+      ]
+    },
+    "Copyright Claims Policy": {
+      "fetch": "https://jiji.co.ke/jiji-pages/copyright-infringement-policy",
+      "select": [
+        ".b-static-page__wrapper"
+      ]
+    }
+  }
+}
