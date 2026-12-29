@@ -1,0 +1,17 @@
+{
+  "name": "Zuku",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.zuku.co.ke/zuku-fiber-terms",
+      "select": [
+        "article"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.zuku.co.ke/data-protection-policy",
+      "select": [
+        "article"
+      ]
+    }
+  }
+}
