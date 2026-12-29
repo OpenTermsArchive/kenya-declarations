@@ -1,0 +1,23 @@
+{
+  "name": "KCB",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://ke.kcbgroup.com/terms-and-conditions",
+      "select": [
+        ".prose"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://ke.kcbgroup.com/data-privacy-policy",
+      "select": [
+        ".prose"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://ke.kcbgroup.com/cookie-policy",
+      "select": [
+        ".prose"
+      ]
+    }
+  }
+}
