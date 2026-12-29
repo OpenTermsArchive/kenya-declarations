@@ -1,0 +1,11 @@
+{
+  "name": "Corporate Staffing",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.corporatestaffing.co.ke/privacy-policy/",
+      "select": [
+        ".entry-content"
+      ]
+    }
+  }
+}
