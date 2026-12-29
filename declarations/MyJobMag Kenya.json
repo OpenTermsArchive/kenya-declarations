@@ -1,0 +1,17 @@
+{
+  "name": "MyJobMag Kenya",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.myjobmag.co.ke/terms",
+      "select": [
+        ".terms-policy"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.myjobmag.co.ke/privacy",
+      "select": [
+        ".terms-policy"
+      ]
+    }
+  }
+}
