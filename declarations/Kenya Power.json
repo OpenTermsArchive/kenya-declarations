@@ -1,0 +1,11 @@
+{
+  "name": "Kenya Power",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.kplc.co.ke/data-privacy",
+      "select": [
+        ".newsarticle"
+      ]
+    }
+  }
+}
