@@ -3,6 +3,24 @@
   "terms": {
     "Terms of Service": {
       "fetch": "https://www.kra.go.ke/images/Corporate_Website_Terms_Conditions.pdf"
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.kra.go.ke/about-kra-footer/data-privacy-policy",
+      "select": [
+        ".blog-title",
+        "details",
+        "#contact",
+        "#amendment"
+      ]
+    },
+    "Complaints Policy": {
+      "fetch": "https://www.kra.go.ke/helping-tax-payers/complaints",
+      "select": [
+        ".cic_wrap"
+      ]
+    },
+    "Service Level Agreement": {
+      "fetch": "https://www.kra.go.ke/images/publications/KRA-2026-Service-Charter--Public.pdf"
     }
   }
 }
