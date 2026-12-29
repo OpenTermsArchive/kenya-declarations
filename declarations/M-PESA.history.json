@@ -1,0 +1,15 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-customer-terms-conditions",
+      "select": [
+        ".content-section"
+      ],
+      "remove": [
+        ".card-body"
+      ],
+      "executeClientScripts": true,
+      "validUntil": "2026-09-22T16:34:14Z"
+    }
+  ]
+}

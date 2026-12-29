@@ -2,12 +2,35 @@
   "name": "M-PESA",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-customer-terms-conditions",
+      "combine": [
+        {
+          "fetch": "https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-customer-terms-conditions",
+          "select": [
+            ".content-section"
+          ],
+          "remove": [
+            ".card-body"
+          ]
+        },
+        {
+          "fetch": "https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/fuliza-m-pesa-terms-conditions",
+          "select": [
+            ".mid-section"
+          ],
+          "remove": [
+            ".border-faq"
+          ]
+        }
+      ],
+      "executeClientScripts": true
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.safaricom.co.ke/data-privacy-statements",
       "select": [
-        ".content-section"
+        ".mid-section"
       ],
       "remove": [
-        ".card-body"
+        ".border-faq"
       ],
       "executeClientScripts": true
     }
