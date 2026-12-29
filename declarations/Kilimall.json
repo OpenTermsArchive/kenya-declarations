@@ -8,6 +8,14 @@
         "[class*=\"content_html\"]"
       ],
       "executeClientScripts": true
+    },
+    "Complaints Policy": {
+      "fetch": "https://www.kilimall.co.ke/help-center/oh_3482",
+      "select": [
+        "[class*=\"content_title\"]",
+        "[class*=\"content_html\"]"
+      ],
+      "executeClientScripts": true
     }
   }
 }
