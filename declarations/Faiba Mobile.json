@@ -6,6 +6,18 @@
       "select": [
         "article"
       ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://jtl.co.ke/legal/privacy",
+      "select": [
+        "article"
+      ]
+    },
+    "Acceptable Use Policy": {
+      "fetch": "https://jtl.co.ke/legal/fair-usage",
+      "select": [
+        "article"
+      ]
     }
   }
 }
