@@ -1,0 +1,41 @@
+{
+  "name": "Jumia Kenya",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.jumia.co.ke/fragment/contents/sp-terms-and-conditions/?lang=en",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".ToTop"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.jumia.co.ke/fragment/contents/sp-privacy/?lang=en",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".ToTop"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.jumia.co.ke/fragment/contents/sp-cookie-notice/?lang=en",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".ToTop"
+      ]
+    },
+    "Complaints Policy": {
+      "fetch": "https://www.jumia.co.ke/fragment/contents/sp-dispute-resolution-policy/?lang=en",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".ToTop"
+      ]
+    }
+  }
+}
