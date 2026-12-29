@@ -1,0 +1,20 @@
+{
+  "name": "Zenka",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://zenka.co.ke/zenka-finance-limited-terms-of-use/",
+      "select": [
+        ".main-content"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://zenka.co.ke/zenka-finance-limited-privacy-policy/",
+      "select": [
+        ".main-content"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://zenka.co.ke/wp-content/uploads/2025/03/Cookies-Policy_Kenya_20-03-2025.pdf"
+    }
+  }
+}
