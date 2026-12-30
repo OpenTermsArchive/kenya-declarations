@@ -1,0 +1,11 @@
+{
+  "name": "Little Drivers",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://little.africa/littletnc.htm",
+      "select": [
+        "body"
+      ]
+    }
+  }
+}
