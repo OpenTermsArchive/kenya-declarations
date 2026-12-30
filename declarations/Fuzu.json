@@ -1,0 +1,40 @@
+{
+  "name": "Fuzu",
+  "terms": {
+    "Terms of Service": {
+      "combine": [
+        {
+          "fetch": "https://www.fuzu.com/legal/terms"
+        },
+        {
+          "fetch": "https://www.fuzu.com/legal/terms/kenya"
+        }
+      ],
+      "select": [
+        "article"
+      ],
+      "executeClientScripts": true
+    },
+    "Privacy Policy": {
+      "combine": [
+        {
+          "fetch": "https://www.fuzu.com/legal/privacy"
+        },
+        {
+          "fetch": "https://www.fuzu.com/legal/privacy/kenya"
+        }
+      ],
+      "select": [
+        "article"
+      ],
+      "executeClientScripts": true
+    },
+    "Trackers Policy": {
+      "fetch": "https://www.fuzu.com/legal/cookies",
+      "select": [
+        "article"
+      ],
+      "executeClientScripts": true
+    }
+  }
+}
