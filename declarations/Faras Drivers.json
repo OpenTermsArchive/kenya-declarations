@@ -1,0 +1,17 @@
+{
+  "name": "Faras Drivers",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://faras.com/terms/provider",
+      "select": [
+        "body"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://faras.com/terms/provider_privacy",
+      "select": [
+        "body"
+      ]
+    }
+  }
+}
