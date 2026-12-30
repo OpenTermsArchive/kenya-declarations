@@ -1,0 +1,19 @@
+{
+  "name": "Kenya Airways",
+  "terms": {
+    "Conditions of Carriage": {
+      "fetch": "https://www.kenya-airways.com/en-ke/policies/conditions-of-carriage/",
+      "select": [
+        ".layout-withsidebar__main"
+      ],
+      "executeClientScripts": true
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.kenya-airways.com/en-ke/policies/privacy-statement/",
+      "select": [
+        ".layout-withsidebar__main"
+      ],
+      "executeClientScripts": true
+    }
+  }
+}
