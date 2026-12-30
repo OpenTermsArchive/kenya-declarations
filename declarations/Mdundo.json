@@ -1,0 +1,17 @@
+{
+  "name": "Mdundo",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://mdundo.com/terms",
+      "select": [
+        ".terms-page_wrapper"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://mdundo.com/privacy",
+      "select": [
+        ".terms-page_wrapper"
+      ]
+    }
+  }
+}
