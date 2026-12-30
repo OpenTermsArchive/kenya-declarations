@@ -1,0 +1,14 @@
+{
+  "name": "Arvocap",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://arvocap.com/docs/ARVOCAP_general-tcs.pdf"
+    },
+    "Privacy Policy": {
+      "fetch": "https://arvocap.com/arvocap-protection-and-privacy-statement",
+      "select": [
+        ".legal-content"
+      ]
+    }
+  }
+}
