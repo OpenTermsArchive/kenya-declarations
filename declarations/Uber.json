@@ -1,0 +1,24 @@
+{
+  "name": "Uber",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.uber.com/ke/en/legal/general-terms-of-use/",
+      "select": [
+        "[data-block-id=\"LongFormContent\"]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.uber.com/legal/en/document/?country=kenya&lang=en&name=privacy-notice",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "[data-block-id=\"LegalJurisdictionSelector\"]",
+        "[data-block-id=\"MultilinkBold\"]"
+      ],
+      "filter": [
+        "pinLinkLocaleToKenya"
+      ]
+    }
+  }
+}
