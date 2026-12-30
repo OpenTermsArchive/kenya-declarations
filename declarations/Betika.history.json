@@ -1,0 +1,11 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://www.ke.sportpesa.com/terms_and_conditions",
+      "select": [
+        ".text-content"
+      ],
+      "validUntil": "2026-12-18T05:38:47Z"
+    }
+  ]
+}
