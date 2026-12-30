@@ -1,0 +1,23 @@
+{
+  "name": "Ndovu",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://ndovu.co/ke/terms-and-conditions",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "nav"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://ndovu.co/ke/privacy",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "nav"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bolt",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://bolt.eu/en/legal/rides/terms-for-riders/",
+      "select": [
+        "[data-gdoc=\"true\"]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://bolt.eu/en-ke/privacy/rides/privacy-for-riders/",
+      "select": [
+        "[data-gdoc=\"true\"]"
+      ]
+    }
+  }
+}

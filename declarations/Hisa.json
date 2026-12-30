@@ -1,0 +1,23 @@
+{
+  "name": "Hisa",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://hisa.co/terms/",
+      "select": [
+        "article"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://hisa.co/privacy/",
+      "select": [
+        "article"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://hisa.co/cookies/",
+      "select": [
+        "article"
+      ]
+    }
+  }
+}
