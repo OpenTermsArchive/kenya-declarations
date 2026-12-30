@@ -1,0 +1,23 @@
+{
+  "name": "BrighterMonday",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.brightermonday.co.ke/terms",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".no-plain-mode"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.brightermonday.co.ke/privacy-policy",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".no-plain-mode"
+      ]
+    }
+  }
+}
